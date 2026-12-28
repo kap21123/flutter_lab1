@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: const MyHomePage(title: 'Flutter BUTTER'),
+      home: const MyHomePage(title: 'Голованов Роман МОАИСбд-31'),
     );
   }
 }
